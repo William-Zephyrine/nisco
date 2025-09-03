@@ -17,9 +17,9 @@
 # from PIL import Image
 
 # # --- KONFIGURASI ---
-# BOT_TOKEN = "MTQxMjA1NDM1NDA4ODY4OTczNQ.GofQIl.DcOkAkK4xZ2h6PyyPMBqXw6190vRYH2_eC0KzE"  # Ganti
+# BOT_TOKEN = ""  # Ganti
 # CHANNEL_ID = 1412054201453777041  # Ganti
-# PASSWORD = "william"  # Ganti
+# PASSWORD = ""  # Ganti
 # MAX_FILE_SIZE = 100 * 1024 * 1024  # 100 MB
 # # -------------------
 
